@@ -1,0 +1,9 @@
+pip install opencv-python mediapipe pygame Pillow numpy
+
+opencv-python
+mediapipe
+pygame
+Pillow
+numpy
+
+sudo apt-get install python3-tk
